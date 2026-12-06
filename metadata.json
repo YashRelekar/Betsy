@@ -1,0 +1,10 @@
+{
+  "name": "Remix Niki Jr — Airport Polaroid Robot Kiosk",
+  "description": "Touchscreen interface for Niki Jr, a Polaroid-printing camera robot in airport waiting areas.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
